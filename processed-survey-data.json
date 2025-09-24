@@ -1,0 +1,802 @@
+[
+  {
+    "Q1": "Female",
+    "Q2": "29 - 44",
+    "Q3": "London",
+    "Q4": "I live with family",
+    "Q5": "Very important",
+    "Q6": "No"
+  },
+  {
+    "Q1": "Male",
+    "Q2": "29 - 44",
+    "Q3": "Yorkshire & Humber",
+    "Q4": "I own a home with a mortgage / HPP",
+    "Q5": "Very important",
+    "Q6": "No"
+  },
+  {
+    "Q1": "Female",
+    "Q2": "29 - 44",
+    "Q3": "West Midlands",
+    "Q4": "I rent",
+    "Q5": "Very important",
+    "Q6": "No"
+  },
+  {
+    "Q1": "Female",
+    "Q2": "18 - 28",
+    "Q3": "Yorkshire & Humber",
+    "Q4": "I live with family",
+    "Q5": "Very important",
+    "Q6": "No"
+  },
+  {
+    "Q1": "Female",
+    "Q2": "45 - 59",
+    "Q3": "London",
+    "Q4": "I own a home with a mortgage / HPP",
+    "Q5": "Very important",
+    "Q6": "No"
+  },
+  {
+    "Q1": "Male",
+    "Q2": "60 or above",
+    "Q3": "West Midlands",
+    "Q4": "I own a home with a mortgage / HPP",
+    "Q5": "Very important",
+    "Q6": "No"
+  },
+  {
+    "Q1": "Female",
+    "Q2": "18 - 28",
+    "Q3": "London",
+    "Q4": "I live with family",
+    "Q5": "Very important",
+    "Q6": "No"
+  },
+  {
+    "Q1": "Female",
+    "Q2": "29 - 44",
+    "Q3": "North West",
+    "Q4": "I rent",
+    "Q5": "Very important",
+    "Q6": "No"
+  },
+  {
+    "Q1": "Male",
+    "Q2": "18 - 28",
+    "Q3": "North West",
+    "Q4": "I live with family",
+    "Q5": "Very important",
+    "Q6": "No"
+  },
+  {
+    "Q1": "Male",
+    "Q2": "29 - 44",
+    "Q3": "North West",
+    "Q4": "I rent",
+    "Q5": "Very important",
+    "Q6": "No"
+  },
+  {
+    "Q1": "Female",
+    "Q2": "45 - 59",
+    "Q3": "West Midlands",
+    "Q4": "I own a home with a mortgage / HPP",
+    "Q5": "Very important",
+    "Q6": "Yes, used in the past"
+  },
+  {
+    "Q1": "Female",
+    "Q2": "18 - 28",
+    "Q3": "London",
+    "Q4": "I live with family",
+    "Q5": "Somewhat important",
+    "Q6": "No"
+  },
+  {
+    "Q1": "Male",
+    "Q2": "60 or above",
+    "Q3": "West Midlands",
+    "Q4": "I own a home with a mortgage / HPP",
+    "Q5": "Very important",
+    "Q6": "Yes, used in the past"
+  },
+  {
+    "Q1": "Female",
+    "Q2": "29 - 44",
+    "Q3": "West Midlands",
+    "Q4": "I rent",
+    "Q5": "Very important",
+    "Q6": "No"
+  },
+  {
+    "Q1": "Female",
+    "Q2": "18 - 28",
+    "Q3": "London",
+    "Q4": "I live with family",
+    "Q5": "Very important",
+    "Q6": "No"
+  },
+  {
+    "Q1": "Male",
+    "Q2": "29 - 44",
+    "Q3": "London",
+    "Q4": "I own a home with a mortgage / HPP",
+    "Q5": "Somewhat important",
+    "Q6": "No"
+  },
+  {
+    "Q1": "Male",
+    "Q2": "45 - 59",
+    "Q3": "London",
+    "Q4": "I own a home with a mortgage / HPP",
+    "Q5": "Somewhat important",
+    "Q6": "No"
+  },
+  {
+    "Q1": "Male",
+    "Q2": "29 - 44",
+    "Q3": "Prefer not to say",
+    "Q4": "I own a home with a mortgage / HPP",
+    "Q5": "Very important",
+    "Q6": "No"
+  },
+  {
+    "Q1": "Female",
+    "Q2": "45 - 59",
+    "Q3": "East Midlands",
+    "Q4": "I rent",
+    "Q5": "Very important",
+    "Q6": "No"
+  },
+  {
+    "Q1": "Male",
+    "Q2": "29 - 44",
+    "Q3": "London",
+    "Q4": "I own a home outright",
+    "Q5": "Very important",
+    "Q6": "Yes, currently using"
+  },
+  {
+    "Q1": "Male",
+    "Q2": "29 - 44",
+    "Q3": "London",
+    "Q4": "I live with family",
+    "Q5": "Somewhat important",
+    "Q6": "No"
+  },
+  {
+    "Q1": "Prefer not to say",
+    "Q2": "29 - 44",
+    "Q3": "London",
+    "Q4": "I rent",
+    "Q5": "Very important",
+    "Q6": "No"
+  },
+  {
+    "Q1": "Female",
+    "Q2": "29 - 44",
+    "Q3": "West Midlands",
+    "Q4": "I live with family",
+    "Q5": "Very important",
+    "Q6": "No"
+  },
+  {
+    "Q1": "Male",
+    "Q2": "18 - 28",
+    "Q3": "West Midlands",
+    "Q4": "I live with family",
+    "Q5": "Very important",
+    "Q6": "No"
+  },
+  {
+    "Q1": "Female",
+    "Q2": "29 - 44",
+    "Q3": "London",
+    "Q4": "I live with family",
+    "Q5": "Very important",
+    "Q6": "No"
+  },
+  {
+    "Q1": "Male",
+    "Q2": "29 - 44",
+    "Q3": "London",
+    "Q4": "I rent",
+    "Q5": "Very important",
+    "Q6": "No"
+  },
+  {
+    "Q1": "Male",
+    "Q2": "29 - 44",
+    "Q3": "London",
+    "Q4": "I live with family",
+    "Q5": "Very important",
+    "Q6": "No"
+  },
+  {
+    "Q1": "Male",
+    "Q2": "29 - 44",
+    "Q3": "London",
+    "Q4": "I live with family",
+    "Q5": "Very important",
+    "Q6": "No"
+  },
+  {
+    "Q1": "Male",
+    "Q2": "29 - 44",
+    "Q3": "London",
+    "Q4": "I rent",
+    "Q5": "Very important",
+    "Q6": "No"
+  },
+  {
+    "Q1": "Female",
+    "Q2": "45 - 59",
+    "Q3": "London",
+    "Q4": "I own a home with a mortgage / HPP",
+    "Q5": "Somewhat important",
+    "Q6": "No"
+  },
+  {
+    "Q1": "Male",
+    "Q2": "29 - 44",
+    "Q3": "London",
+    "Q4": "I rent",
+    "Q5": "Very important",
+    "Q6": "No"
+  },
+  {
+    "Q1": "Male",
+    "Q2": "29 - 44",
+    "Q3": "London",
+    "Q4": "I live with family",
+    "Q5": "Very important",
+    "Q6": "No"
+  },
+  {
+    "Q1": "Male",
+    "Q2": "29 - 44",
+    "Q3": "London",
+    "Q4": "I rent",
+    "Q5": "Very important",
+    "Q6": "No"
+  },
+  {
+    "Q1": "Male",
+    "Q2": "18 - 28",
+    "Q3": "London",
+    "Q4": "I live with family",
+    "Q5": "Very important",
+    "Q6": "No"
+  },
+  {
+    "Q1": "Female",
+    "Q2": "29 - 44",
+    "Q3": "West Midlands",
+    "Q4": "I live with family",
+    "Q5": "Very important",
+    "Q6": "No"
+  },
+  {
+    "Q1": "Male",
+    "Q2": "29 - 44",
+    "Q3": "Wales",
+    "Q4": "I own a home with a mortgage / HPP",
+    "Q5": "Very important",
+    "Q6": "No"
+  },
+  {
+    "Q1": "Female",
+    "Q2": "18 - 28",
+    "Q3": "West Midlands",
+    "Q4": "I live with family",
+    "Q5": "Very important",
+    "Q6": "No"
+  },
+  {
+    "Q1": "Female",
+    "Q2": "45 - 59",
+    "Q3": "South East",
+    "Q4": "I own a home with a mortgage / HPP",
+    "Q5": "Somewhat important",
+    "Q6": "No"
+  },
+  {
+    "Q1": "Male",
+    "Q2": "29 - 44",
+    "Q3": "Prefer not to say",
+    "Q4": "I own a home outright",
+    "Q5": "Very important",
+    "Q6": "No"
+  },
+  {
+    "Q1": "Female",
+    "Q2": "29 - 44",
+    "Q3": "North East",
+    "Q4": "I rent",
+    "Q5": "Very important",
+    "Q6": "No"
+  },
+  {
+    "Q1": "Female",
+    "Q2": "29 - 44",
+    "Q3": "London",
+    "Q4": "I own a home with a mortgage / HPP",
+    "Q5": "Somewhat important",
+    "Q6": "No"
+  },
+  {
+    "Q1": "Male",
+    "Q2": "29 - 44",
+    "Q3": "London",
+    "Q4": "I rent",
+    "Q5": "Somewhat important",
+    "Q6": "No"
+  },
+  {
+    "Q1": "Female",
+    "Q2": "45 - 59",
+    "Q3": "Prefer not to say",
+    "Q4": "I own a home outright",
+    "Q5": "Very important",
+    "Q6": "Yes, used in the past"
+  },
+  {
+    "Q1": "Female",
+    "Q2": "29 - 44",
+    "Q3": "South East",
+    "Q4": "I rent",
+    "Q5": "Very important",
+    "Q6": "No"
+  },
+  {
+    "Q1": "Female",
+    "Q2": "29 - 44",
+    "Q3": "North West",
+    "Q4": "I own a home with a mortgage / HPP",
+    "Q5": "Very important",
+    "Q6": "No"
+  },
+  {
+    "Q1": "Male",
+    "Q2": "45 - 59",
+    "Q3": "East Midlands",
+    "Q4": "I own a home with a mortgage / HPP",
+    "Q5": "Very important",
+    "Q6": "No"
+  },
+  {
+    "Q1": "Male",
+    "Q2": "29 - 44",
+    "Q3": "North West",
+    "Q4": "I live with family",
+    "Q5": "Very important",
+    "Q6": "No"
+  },
+  {
+    "Q1": "Male",
+    "Q2": "29 - 44",
+    "Q3": "South East",
+    "Q4": "I own a home with a mortgage / HPP",
+    "Q5": "Very important",
+    "Q6": "Yes, currently using"
+  },
+  {
+    "Q1": "Male",
+    "Q2": "45 - 59",
+    "Q3": "North West",
+    "Q4": "I own a home outright",
+    "Q5": "Very important",
+    "Q6": "No"
+  },
+  {
+    "Q1": "Male",
+    "Q2": "29 - 44",
+    "Q3": "London",
+    "Q4": "I rent",
+    "Q5": "Very important",
+    "Q6": "No"
+  },
+  {
+    "Q1": "Male",
+    "Q2": "45 - 59",
+    "Q3": "South East",
+    "Q4": "I own a home with a mortgage / HPP",
+    "Q5": "Somewhat important",
+    "Q6": "No"
+  },
+  {
+    "Q1": "Male",
+    "Q2": "29 - 44",
+    "Q3": "North West",
+    "Q4": "I live with family",
+    "Q5": "Very important",
+    "Q6": "No"
+  },
+  {
+    "Q1": "Female",
+    "Q2": "18 - 28",
+    "Q3": "London",
+    "Q4": "I live with family",
+    "Q5": "Very important",
+    "Q6": "No"
+  },
+  {
+    "Q1": "Female",
+    "Q2": "29 - 44",
+    "Q3": "North West",
+    "Q4": "I own a home outright",
+    "Q5": "Very important",
+    "Q6": "No"
+  },
+  {
+    "Q1": "Female",
+    "Q2": "29 - 44",
+    "Q3": "London",
+    "Q4": "I live with family",
+    "Q5": "Very important",
+    "Q6": "No"
+  },
+  {
+    "Q1": "Male",
+    "Q2": "45 - 59",
+    "Q3": "London",
+    "Q4": "I own a home outright",
+    "Q5": "Very important",
+    "Q6": "No"
+  },
+  {
+    "Q1": "Male",
+    "Q2": "45 - 59",
+    "Q3": "North West",
+    "Q4": "I rent",
+    "Q5": "Very important",
+    "Q6": "No"
+  },
+  {
+    "Q1": "Male",
+    "Q2": "29 - 44",
+    "Q3": "London",
+    "Q4": "I live with family",
+    "Q5": "Very important",
+    "Q6": "No"
+  },
+  {
+    "Q1": "Female",
+    "Q2": "45 - 59",
+    "Q3": "West Midlands",
+    "Q4": "I rent",
+    "Q5": "Very important",
+    "Q6": "No"
+  },
+  {
+    "Q1": "Male",
+    "Q2": "29 - 44",
+    "Q3": "East Midlands",
+    "Q4": "I own a home with a mortgage / HPP",
+    "Q5": "Very important",
+    "Q6": "No"
+  },
+  {
+    "Q1": "Female",
+    "Q2": "29 - 44",
+    "Q3": "London",
+    "Q4": "I rent",
+    "Q5": "Very important",
+    "Q6": "No"
+  },
+  {
+    "Q1": "Female",
+    "Q2": "45 - 59",
+    "Q3": "East Midlands",
+    "Q4": "I own a home outright",
+    "Q5": "Very important",
+    "Q6": "No"
+  },
+  {
+    "Q1": "Male",
+    "Q2": "29 - 44",
+    "Q3": "East Midlands",
+    "Q4": "I own a home with a mortgage / HPP",
+    "Q5": "Very important",
+    "Q6": "Yes, currently using"
+  },
+  {
+    "Q1": "Female",
+    "Q2": "60 or above",
+    "Q3": "London",
+    "Q4": "I own a home outright",
+    "Q5": "Very important",
+    "Q6": "No"
+  },
+  {
+    "Q1": "Female",
+    "Q2": "29 - 44",
+    "Q3": "North West",
+    "Q4": "I rent",
+    "Q5": "Very important",
+    "Q6": "No"
+  },
+  {
+    "Q1": "Female",
+    "Q2": "45 - 59",
+    "Q3": "South West",
+    "Q4": "I rent",
+    "Q5": "Very important",
+    "Q6": "No"
+  },
+  {
+    "Q1": "Male",
+    "Q2": "29 - 44",
+    "Q3": "London",
+    "Q4": "I own a home with a mortgage / HPP",
+    "Q5": "Very important",
+    "Q6": "No"
+  },
+  {
+    "Q1": "Female",
+    "Q2": "29 - 44",
+    "Q3": "Yorkshire & Humber",
+    "Q4": "I live with family",
+    "Q5": "Very important",
+    "Q6": "No"
+  },
+  {
+    "Q1": "Female",
+    "Q2": "45 - 59",
+    "Q3": "East Midlands",
+    "Q4": "I own a home outright",
+    "Q5": "Very important",
+    "Q6": "No"
+  },
+  {
+    "Q1": "Female",
+    "Q2": "18 - 28",
+    "Q3": "North West",
+    "Q4": "I live with family",
+    "Q5": "Very important",
+    "Q6": "No"
+  },
+  {
+    "Q1": "Male",
+    "Q2": "29 - 44",
+    "Q3": "London",
+    "Q4": "I rent",
+    "Q5": "Very important",
+    "Q6": "No"
+  },
+  {
+    "Q1": "Male",
+    "Q2": "18 - 28",
+    "Q3": "London",
+    "Q4": "Prefer not to say",
+    "Q5": "Somewhat important",
+    "Q6": "No"
+  },
+  {
+    "Q1": "Female",
+    "Q2": "45 - 59",
+    "Q3": "London",
+    "Q4": "I own a home with a mortgage / HPP",
+    "Q5": "Somewhat important",
+    "Q6": "No"
+  },
+  {
+    "Q1": "Female",
+    "Q2": "29 - 44",
+    "Q3": "Yorkshire & Humber",
+    "Q4": "I own a home with a mortgage / HPP",
+    "Q5": "Very important",
+    "Q6": "No"
+  },
+  {
+    "Q1": "Female",
+    "Q2": "18 - 28",
+    "Q3": "London",
+    "Q4": "I live with family",
+    "Q5": "Very important",
+    "Q6": "No"
+  },
+  {
+    "Q1": "Female",
+    "Q2": "60 or above",
+    "Q3": "Wales",
+    "Q4": "I own a home with a mortgage / HPP",
+    "Q5": "Very important",
+    "Q6": "No"
+  },
+  {
+    "Q1": "Female",
+    "Q2": "29 - 44",
+    "Q3": "London",
+    "Q4": "I live with family",
+    "Q5": "Very important",
+    "Q6": "No"
+  },
+  {
+    "Q1": "Female",
+    "Q2": "45 - 59",
+    "Q3": "South East",
+    "Q4": "I own a home outright",
+    "Q5": "Very important",
+    "Q6": "No"
+  },
+  {
+    "Q1": "Male",
+    "Q2": "18 - 28",
+    "Q3": "North West",
+    "Q4": "I rent",
+    "Q5": "Very important",
+    "Q6": "No"
+  },
+  {
+    "Q1": "Female",
+    "Q2": "18 - 28",
+    "Q3": "London",
+    "Q4": "I live with family",
+    "Q5": "Very important",
+    "Q6": "No"
+  },
+  {
+    "Q1": "Female",
+    "Q2": "18 - 28",
+    "Q3": "London",
+    "Q4": "I live with family",
+    "Q5": "Very important",
+    "Q6": "No"
+  },
+  {
+    "Q1": "Female",
+    "Q2": "18 - 28",
+    "Q3": "London",
+    "Q4": "I rent",
+    "Q5": "Very important",
+    "Q6": "No"
+  },
+  {
+    "Q1": "Female",
+    "Q2": "45 - 59",
+    "Q3": "South East",
+    "Q4": "I rent",
+    "Q5": "Very important",
+    "Q6": "No"
+  },
+  {
+    "Q1": "Male",
+    "Q2": "45 - 59",
+    "Q3": "West Midlands",
+    "Q4": "I own a home outright",
+    "Q5": "Very important",
+    "Q6": "Yes, used in the past"
+  },
+  {
+    "Q1": "Female",
+    "Q2": "45 - 59",
+    "Q3": "Yorkshire & Humber",
+    "Q4": "I own a home with a mortgage / HPP",
+    "Q5": "Very important",
+    "Q6": "No"
+  },
+  {
+    "Q1": "Male",
+    "Q2": "18 - 28",
+    "Q3": "London",
+    "Q4": "I live with family",
+    "Q5": "Very important",
+    "Q6": "No"
+  },
+  {
+    "Q1": "Female",
+    "Q2": "18 - 28",
+    "Q3": "London",
+    "Q4": "I own a home with a mortgage / HPP",
+    "Q5": "Very important",
+    "Q6": "No"
+  },
+  {
+    "Q1": "Male",
+    "Q2": "29 - 44",
+    "Q3": "London",
+    "Q4": "I rent",
+    "Q5": "Not very important",
+    "Q6": "No"
+  },
+  {
+    "Q1": "Male",
+    "Q2": "45 - 59",
+    "Q3": "London",
+    "Q4": "I rent",
+    "Q5": "Very important",
+    "Q6": "No"
+  },
+  {
+    "Q1": "Male",
+    "Q2": "45 - 59",
+    "Q3": "London",
+    "Q4": "I own a home outright",
+    "Q5": "Very important",
+    "Q6": "No"
+  },
+  {
+    "Q1": "Male",
+    "Q2": "18 - 28",
+    "Q3": "London",
+    "Q4": "I live with family",
+    "Q5": "Very important",
+    "Q6": "No"
+  },
+  {
+    "Q1": "Male",
+    "Q2": "18 - 28",
+    "Q3": "London",
+    "Q4": "I rent",
+    "Q5": "Very important",
+    "Q6": "No"
+  },
+  {
+    "Q1": "Male",
+    "Q2": "29 - 44",
+    "Q3": "North West",
+    "Q4": "I own a home outright",
+    "Q5": "Very important",
+    "Q6": "No"
+  },
+  {
+    "Q1": "Male",
+    "Q2": "29 - 44",
+    "Q3": "North West",
+    "Q4": "I rent",
+    "Q5": "Very important",
+    "Q6": "No"
+  },
+  {
+    "Q1": "Male",
+    "Q2": "29 - 44",
+    "Q3": "London",
+    "Q4": "I rent",
+    "Q5": "Very important",
+    "Q6": "No"
+  },
+  {
+    "Q1": "Male",
+    "Q2": "29 - 44",
+    "Q3": "London",
+    "Q4": "I live with family",
+    "Q5": "Very important",
+    "Q6": "No"
+  },
+  {
+    "Q1": "Male",
+    "Q2": "29 - 44",
+    "Q3": "London",
+    "Q4": "I own a home with a mortgage / HPP",
+    "Q5": "Very important",
+    "Q6": "No"
+  },
+  {
+    "Q1": "Male",
+    "Q2": "29 - 44",
+    "Q3": "South East",
+    "Q4": "I own a home with a mortgage / HPP",
+    "Q5": "Very important",
+    "Q6": "No"
+  },
+  {
+    "Q1": "Female",
+    "Q2": "Prefer not to say",
+    "Q3": "Prefer not to say",
+    "Q4": "I own a home with a mortgage / HPP",
+    "Q5": "Very important",
+    "Q6": "No"
+  },
+  {
+    "Q1": "Female",
+    "Q2": "45 - 59",
+    "Q3": "West Midlands",
+    "Q4": "I own a home with a mortgage / HPP",
+    "Q5": "Very important",
+    "Q6": "No"
+  }
+]

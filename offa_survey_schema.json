@@ -1,0 +1,154 @@
+{
+  "Q7": {
+    "type": "multi-select",
+    "question": "Why did you choose an Islamic home finance product over a conventional mortgage?",
+    "options": [
+      "Religious beliefs / ethical values",
+      "Avoiding interest (riba)",
+      "Transparency in transactions",
+      "Supporting Muslim community",
+      "Alignment with personal values",
+      "Other reasons"
+    ]
+  },
+  "Q11": {
+    "type": "multi-select",
+    "question": "What specific challenges did you face during your Islamic home finance journey?",
+    "options": [
+      "Long decision times",
+      "High costs",
+      "Hard to find providers",
+      "Too much paperwork/documents required",
+      "Lack of transparency",
+      "Poor customer service",
+      "Not enough options",
+      "Other challenges"
+    ]
+  },
+  "Q12": {
+    "type": "multi-select",
+    "question": "What could be improved about Islamic home finance products or providers?",
+    "options": [
+      "Faster application decisions",
+      "Lower costs",
+      "More providers to choose from",
+      "Clearer explanation of Sharia compliance",
+      "Improved customer service",
+      "Better digital experience",
+      "Other improvements"
+    ]
+  },
+  "Q15": {
+    "type": "multi-select",
+    "question": "What were the main reasons you chose not to use Islamic home finance?",
+    "options": [
+      "Too expensive",
+      "Not enough options",
+      "Didn't trust the providers",
+      "Not sure it's genuinely Sharia-compliant",
+      "Too complex or slow",
+      "Not aware of it",
+      "Already had a mortgage before learning about it",
+      "Other reasons"
+    ]
+  },
+  "Q16": {
+    "type": "multi-select",
+    "question": "How do you feel about having a conventional mortgage rather than a Sharia-compliant one?",
+    "options": [
+      "I feel unhappy or uneasy about it because of my faith",
+      "It is not an issue for me"
+    ]
+  },
+  "Q18": {
+    "type": "multi-select",
+    "question": "What would further encourage you to consider Islamic home finance in the future?",
+    "options": [
+      "More competitive prices",
+      "Trusted recommendation",
+      "Greater confidence in Sharia compliance",
+      "Improved reputation",
+      "Easier access and application",
+      "Ethical and values-aligned",
+      "Other factors"
+    ]
+  },
+  "Q19": {
+    "type": "multi-select",
+    "question": "Which of the following best describes your perception of Islamic home finance products in the UK?",
+    "options": [
+      "Too expensive",
+      "Not enough providers",
+      "I'm unsure what they offer",
+      "I'm unsure how they are different to conventional",
+      "Old-fashioned and slow",
+      "Halal",
+      "Don't believe it's halal",
+      "Other perceptions"
+    ]
+  },
+  "Q1": {
+    "type": "single-select",
+    "question": "What is your gender?"
+  },
+  "Q2": {
+    "type": "single-select",
+    "question": "How old are you?"
+  },
+  "Q3": {
+    "type": "single-select",
+    "question": "Which region of the UK do you live in?"
+  },
+  "Q4": {
+    "type": "single-select",
+    "question": "Which of the following best describes your current housing status?"
+  },
+  "Q5": {
+    "type": "single-select",
+    "question": "How important is it to you that your financial products (e.g., mortgages, pensions, savings) align with your ethical or religious beliefs?"
+  },
+  "Q6": {
+    "type": "single-select",
+    "question": "Have you ever used an Islamic home finance product (e.g. 'Home Purchase Plan' / Sharia-compliant mortgage)?"
+  },
+  "Q8": {
+    "type": "single-select",
+    "question": "How would you rate your overall experience with Islamic home finance providers?"
+  },
+  "Q9": {
+    "type": "single-select",
+    "question": "How long did you have to wait for a property finance decision after you applied?"
+  },
+  "Q13": {
+    "type": "single-select",
+    "question": "Have you ever used a conventional (non-Halal) mortgage?"
+  },
+  "Q14": {
+    "type": "single-select",
+    "question": "Did you consider Islamic finance alternatives before choosing your conventional mortgage?"
+  },
+  "Q17": {
+    "type": "single-select",
+    "question": "Would you consider using an Islamic home finance product in the future?"
+  },
+  "Q20": {
+    "type": "single-select",
+    "question": "Have you ever struggled to find financial products that meet your Islamic values?"
+  },
+  "Q21": {
+    "type": "single-select",
+    "question": "Do you feel that your financial choices are restricted due to your religious beliefs?"
+  },
+  "Q22": {
+    "type": "single-select",
+    "question": "What is your main motivation for wanting to own a home?"
+  },
+  "Q23": {
+    "type": "single-select",
+    "question": "Are you looking to buy a property in the next 5 years?"
+  },
+  "Q24": {
+    "type": "single-select",
+    "question": "Would you be interested in using a HPP to buy the property?"
+  }
+}
